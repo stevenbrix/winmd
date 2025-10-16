@@ -1,0 +1,4 @@
+module winmd {
+  header "winmd_reader.h"
+  export *
+}
